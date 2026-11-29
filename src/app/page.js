@@ -34,14 +34,14 @@ const projects = [
     category: "Data & Reporting",
       title: "Weekly Payroll Spreadsheet",
       result: "A payroll sheet for 20+ employees covering five weeks. It tracks hours worked, overtime hours, pay, overtime bonus and total pay each week.",
-      image: "/Data4.png",
+      image: "/data4.png",
     },
   {
     category: "Lead Research",
     title: "Business Lead Research & Prospect List",
     result:
       "Business and contact information researched, verified, and organised into a structured prospect list.",
-    image: "/sampleImage2.jpg",
+    image: "/sampleimage2.jpg",
   },
   {
     category: "Web Development",
@@ -60,7 +60,7 @@ const projectCollections = {
     category: "Data & Reporting",
     title: "Spreadsheet Data Cleaning & Organisation",
     description:"Data organised, inconsistencies reviewed, and records structured for easier analysis and reporting.",
-    image: "/sampleImage1.jpg",
+    image: "/sampleimage1.jpg",
   },
     {
       title: "Order Tracking Spreadsheet",
@@ -70,7 +70,7 @@ const projectCollections = {
     {
       title: "Employee Test Results Tracker",
       description: "A grade book for four employee assessments (safety, company philosophy, financial skills and a drug test). Scores are converted to percentages, shown with icon-set colour coding, and results below the pass mark are highlighted.",
-      image: "/Data5.png",
+      image: "/data5.png",
     },
   ],
 
@@ -78,7 +78,7 @@ const projectCollections = {
     {
       title: "Business Lead Research & Prospect List",
       description: "Researching businesses and organising prospect information.",
-      image: "/sampleImage2.jpg",
+      image: "/sampleimage2.jpg",
     },
   ],
 
