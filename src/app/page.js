@@ -30,13 +30,12 @@ const roles = [
 
 // FEATURED PROJECTS
 const projects = [
-  {
+   {
     category: "Data & Reporting",
-    title: "Spreadsheet Data Cleaning & Organisation",
-    result:
-      "Data organised, inconsistencies reviewed, and records structured for easier analysis and reporting.",
-    image: "/sampleImage1.jpg",
-  },
+      title: "Weekly Payroll Spreadsheet",
+      result: "A payroll sheet for 20+ employees covering five weeks. It tracks hours worked, overtime hours, pay, overtime bonus and total pay each week.",
+      image: "/Data4.png",
+    },
   {
     category: "Lead Research",
     title: "Business Lead Research & Prospect List",
@@ -57,15 +56,16 @@ const projects = [
 // Add only genuine additional projects and their screenshots here.
 const projectCollections = {
   "Data & Reporting": [
+      {
+    category: "Data & Reporting",
+    title: "Spreadsheet Data Cleaning & Organisation",
+    description:"Data organised, inconsistencies reviewed, and records structured for easier analysis and reporting.",
+    image: "/sampleImage1.jpg",
+  },
     {
       title: "Order Tracking Spreadsheet",
       description: "A 120-order tracker built in Google Sheets, with order dates, colour-coded status dropdowns and automatically calculated totals. Practice dataset with fictional customers and orders.",
       image: "/Data2.png",
-    },
-    {
-      title: "Weekly Payroll Spreadsheet",
-      description: "A payroll sheet for 20+ employees covering five weeks. It tracks hours worked, overtime hours, pay, overtime bonus and total pay each week.",
-      image: "/Data4.png",
     },
     {
       title: "Employee Test Results Tracker",
@@ -265,7 +265,7 @@ export default function Home() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
               </span>
-              Available for remote work · Nigeria (WAT)
+              Available for remote work ·
             </div>
 
             <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[#D5B36A]">
@@ -291,46 +291,46 @@ export default function Home() {
               </a>
 
               <a
-                href="[LINK_TO_CV]"
-                download
+                href="/salaam Ridwat Cv.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded border border-white/40 px-6 py-3 font-semibold text-white transition hover:bg-white/10"
               >
-                Download CV
+                View CV ↗
               </a>
             </div>
           </div>
 
           {/* WHY HIRE ME */}
-          <div className="rounded-md border border-[#DDE2E6] border-t-4 border-t-[#D5B36A] bg-white p-7 sm:p-8">
-            <div className="mb-5 flex items-center justify-between">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8B6B2E]">
-                Why hire me
-              </span>
-              <span className="text-xl text-[#D5B36A]">✳</span>
-            </div>
+         {/* WHY HIRE ME */}
+<div className="rounded-md border border-[#DDE2E6] border-t-4 border-t-[#D5B36A] bg-white p-7 sm:p-8">
+  <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8B6B2E]">
+    Why hire me
+  </span>
 
-            {[
-              ["01", "Accurate", "I check my work before you have to."],
-              ["02", "Technical", "I automate what others do by hand."],
-              ["03", "Reliable", "Backup internet and power, on time."],
-            ].map(([number, title, description]) => (
-              <div
-                key={number}
-                className="flex gap-4 border-t border-[#DDE2E6] py-4 first:border-t-0"
-              >
-                <span className="font-serif text-lg text-[#8B6B2E]">
-                  {number}
-                </span>
+  <h2 className="mt-3 font-serif text-2xl font-medium leading-snug text-[#0B1F3A]">
+    I take the digital stress off your plate.
+  </h2>
 
-                <div>
-                  <h3 className="font-serif text-xl font-medium text-[#0B1F3A]">
-                    {title}
-                  </h3>
-                  <p className="text-sm text-[#51606E]">{description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+  <div className="mt-5">
+    {[
+      ["01", "Less checking", "I double-check my work, so you don't have to."],
+      ["02", "Less busywork", "I handle the repetitive tasks, using spreadsheets and small tools I build."],
+      ["03", "Less worry", "Stable internet, backup power and clear updates. You always know where things stand."],
+    ].map(([number, title, description]) => (
+      <div
+        key={number}
+        className="flex gap-4 border-t border-[#DDE2E6] py-4 first:border-t-0"
+      >
+        <span className="font-serif text-lg text-[#8B6B2E]">{number}</span>
+        <div>
+          <h3 className="font-serif text-xl font-medium text-[#0B1F3A]">{title}</h3>
+          <p className="text-sm text-[#51606E]">{description}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
         </div>
       </section>
 
@@ -477,13 +477,13 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() =>
-                  openImage("/sample4.png", "Computer specifications")
+                  openImage("/sample3.png", "Computer specifications")
                 }
                 className="group relative block w-full bg-[#FAFAF8] p-3"
                 aria-label="View computer specifications"
               >
                 <img
-                  src="/sample4.png"
+                  src="/sample3.png"
                   alt="Computer specifications"
                   className="h-auto max-h-[360px] w-full rounded object-contain"
                 />
@@ -507,13 +507,13 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() =>
-                  openImage("/sample3.png", "Internet speed test")
+                  openImage("/sample4.png", "Internet speed test")
                 }
                 className="group relative block w-full bg-[#FAFAF8] p-3"
                 aria-label="View internet speed test"
               >
                 <img
-                  src="/sample3.png"
+                  src="/sample4.png"
                   alt="Internet speed test results"
                   className="h-auto max-h-[360px] w-full rounded object-contain"
                 />
@@ -541,7 +541,7 @@ export default function Home() {
           </h2>
 
           <a
-            href="mailto:[okunlolaridwant@gmail.com]?subject=Remote%20role"
+            href="mailto:okunlolaridwanat@gmail.com?subject=Remote%20role"
             className={`${buttonGold} mt-8`}
           >
             Email me ↗
