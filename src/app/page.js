@@ -32,9 +32,10 @@ const roles = [
 const projects = [
    {
     category: "Data & Reporting",
-      title: "Weekly Payroll Spreadsheet",
-      result: "A payroll sheet for 20+ employees covering five weeks. It tracks hours worked, overtime hours, pay, overtime bonus and total pay each week.",
-      image: "/data4.png",
+    title: "Order Tracking Spreadsheet",
+      result: "A 120-order tracker built in Google Sheets, with order dates, colour-coded status dropdowns and automatically calculated totals. Practice dataset with fictional customers and orders.",
+      image: "/Data2.png",
+      
     },
   {
     category: "Lead Research",
@@ -58,9 +59,9 @@ const projectCollections = {
   "Data & Reporting": [
       {
     category: "Data & Reporting",
-    title: "Spreadsheet Data Cleaning & Organisation",
-    description:"Data organised, inconsistencies reviewed, and records structured for easier analysis and reporting.",
-    image: "/sampleimage1.jpg",
+   title: "Weekly Payroll Spreadsheet",
+      description: "A payroll sheet for 20+ employees covering five weeks. It tracks hours worked, overtime hours, pay, overtime bonus and total pay each week.",
+      image: "/data4.png",
   },
     {
       title: "Order Tracking Spreadsheet",
