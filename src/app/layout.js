@@ -13,16 +13,36 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   metadataBase: new URL("https://salaamridwat.vercel.app"),
-  title: "Salaam Ridwat | Data Entry, Research & Web Developer",
+
+  title: {
+    default: "Salaam Ridwat | Personal Website Design & Development",
+    template: "%s | Salaam Ridwat",
+  },
+
   description:
-    "Remote data entry, research and lead generation support, backed by 3+ years as a web developer.",
+    "Thoughtfully designed websites for individuals and professionals. Personal websites, professional portfolios and custom website development by Ridwat.",
+
+  applicationName: "Salaam Ridwat",
+
+  icons: {
+    icon: "/icon.svg",
+  },
+
   openGraph: {
-    title: "Salaam Ridwat | Data Entry, Research & Web Developer",
+    title: "Salaam Ridwat | Websites Built Around You",
     description:
-      "Remote data entry, research and lead generation support, backed by 3+ years as a web developer.",
+      "Your work deserves a home of its own. Discover thoughtfully designed personal websites and professional portfolios.",
     url: "https://salaamridwat.vercel.app",
     siteName: "Salaam Ridwat",
+    locale: "en_US",
     type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Salaam Ridwat | Personal Website Design",
+    description:
+      "Thoughtfully designed websites for individuals and professionals.",
   },
 };
 
@@ -32,7 +52,9 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+      </body>
     </html>
   );
 }
