@@ -38,7 +38,7 @@ export default function AboutPage() {
 
             <div className="relative overflow-hidden border border-[#DDE2E6] bg-white p-2 shadow-lg">
               <img
-                src="/ridwat.jpg"
+                src="/Ridwat.jpg"
                 alt="Ridwat, the web developer behind Salaam Ridwat"
                 className="aspect-[4/5] w-full object-cover object-center"
               />
